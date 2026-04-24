@@ -50,7 +50,7 @@ I leave you links to NodeJS and Python for installation:
 First of all download the project to start using it, do it from the terminal:
 
 ```shell
-$ git clone https://github.com/Remy349/todo-app-flask-reactjs.git
+$ git clone https://github.com/Raissa12best/Tasks-App.git
 
 $ cd todo-app-flask-reactjs
 ```
